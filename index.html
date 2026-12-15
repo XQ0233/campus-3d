@@ -1,0 +1,59 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#202d28" />
+    <meta name="description" content="沈阳师范大学时代广场 · 第一人称校园漫游" />
+    <link rel="icon" href="data:," />
+    <title>时代广场 · Campus 3D Explorer</title>
+    <script type="module" crossorigin src="./assets/index-BBDyfQnK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-fXi9uxVl.css">
+  </head>
+  <body>
+    <div id="viewport" aria-label="三维校园场景"></div>
+    <header class="topbar"><a class="brand" href="./"><span class="brand-mark">C3D</span><span>Campus 3D Explorer<small>沈阳师范大学</small></span></a></header>
+    <main id="menu" class="menu">
+      <h1>时代广场</h1>
+      <p class="intro">从世纪钟出发，走过沈师的红砖楼与秋日林荫。</p>
+      <button id="start" type="button">开始漫游 <span>↗</span></button>
+      <p id="status" role="status"></p>
+      <div class="settings">
+        <label for="mouse-sensitivity">鼠标灵敏度 <output id="mouse-value" for="mouse-sensitivity">0.22</output></label>
+        <input id="mouse-sensitivity" type="range" min="0.08" max="0.55" step="0.01" value="0.22" />
+      </div>
+      <nav class="viewpoints" aria-label="前往观景点">
+        <button type="button" data-viewpoint="square">时代广场</button>
+        <button type="button" data-viewpoint="clock">世纪钟</button>
+        <button type="button" data-viewpoint="teaching">一楼教室</button>
+        <button type="button" id="aerial">上帝视角</button>
+      </nav>
+      <div class="instructions"><span><kbd>WASD</kbd> 移动</span><span><kbd>空格</kbd> 跳跃</span><span><kbd>G</kbd> 切换视角</span><span><kbd>ESC</kbd> 暂停</span></div>
+    </main>
+    <section id="aerial-tools" aria-label="高空视角控制" hidden>
+      <div id="campus-labels" class="orbit-only" aria-hidden="true"></div>
+      <div class="aerial-actions">
+        <button id="back-to-ground" type="button">← 返回地面 <kbd>G</kbd></button>
+        <div class="orbit-actions">
+          <button id="full-campus" type="button" class="orbit-only">全校总览</button>
+          <button id="center-orbit" type="button" class="orbit-only">我的位置</button>
+          <button id="reset-orbit" type="button" class="orbit-only">复位</button>
+          <button id="reference" type="button">卫星对照</button>
+        </div>
+      </div>
+      <div class="orbit-guide orbit-only">
+        <span class="altitude">高度 <b id="orbit-height"></b></span>
+        <strong>单击空地降落</strong><span>左键拖动平移</span><span>右键旋转 / 俯仰</span><span>滚轮缩放</span>
+      </div>
+      <div id="orbit-notice" role="status" hidden></div>
+    </section>
+    <a class="map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a>
+    <div id="reticle" hidden aria-hidden="true"></div>
+    <aside class="map-panel" aria-label="校园导览">
+      <div class="map-heading"><span>校园导览</span><span>↑ 汇文楼方向</span></div>
+      <canvas id="campus-map" width="620" height="420" role="img" aria-label="时代广场周边建筑与当前位置"></canvas>
+    </aside>
+    <div id="walking" hidden>WASD 移动 · 空格 跳跃 · G 上帝视角 · ESC 设置</div>
+    <div id="fatal" hidden role="alert"></div>
+  </body>
+</html>
