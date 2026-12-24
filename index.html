@@ -9,7 +9,7 @@
     <title>校园 3D 漫游</title>
     <!-- The first paint must work before the application bundle arrives. -->
     <style>body{background:#202d28;margin:0}#loading~:not(script){visibility:hidden}#loading{z-index:20;color:#fff3dc;text-align:center;background:radial-gradient(at 50% 40%,#324b3f,#1a2a25 75%);place-items:center;font:14px Microsoft YaHei,PingFang SC,sans-serif;display:grid;position:fixed;inset:0;overflow:auto}#loading .splash{width:min(360px,82vw);padding:22px 0}#loading svg{color:#e7c68f;width:82%;margin:0 auto 18px;display:block}#loading strong{letter-spacing:.12em;margin-bottom:36px;font:400 clamp(26px,7vw,36px) SimSun,serif;display:block}#load-track{background:#fff2d526;border-radius:4px;height:4px;overflow:hidden}#load-track i{border-radius:inherit;transform-origin:0;background:#efc580;height:100%;transition:transform .15s ease-out;display:block}#load-track:not([aria-valuenow]) i{width:36%;animation:1.4s ease-in-out infinite stream}@keyframes stream{0%{transform:translate(-105%)}to{transform:translate(280%)}}#load-status{color:#eee7d9;justify-content:space-between;gap:8px;margin:14px 0 0;font-size:13px;display:flex}#load-step{color:#efce9c;font-variant-numeric:tabular-nums}#loading a{color:#efce9c;line-height:3}@media (prefers-reduced-motion:reduce){#load-track:not([aria-valuenow]) i{opacity:.4;width:100%;animation:none}#load-track i{transition:none}}</style>
-    <script type="module" crossorigin src="./assets/index-DQeLx0l0.js"></script>
+    <script type="module" crossorigin src="./assets/index-CZg6oOSR.js"></script>
   </head>
   <body>
     <section id="loading" aria-label="正在加载三维校园">
@@ -71,6 +71,9 @@
         <button type="button" data-viewpoint="clock">世纪钟</button>
         <button type="button" data-viewpoint="teaching">一楼教室</button>
         <button type="button" id="aerial">上帝视角</button>
+        <select id="entrance-view" aria-label="前往建筑入口">
+          <option value="">前往建筑入口</option>
+        </select>
       </nav>
       <div class="instructions"><span><kbd>WASD</kbd> 移动</span><span><kbd>空格</kbd> 跳跃</span><span><kbd>G</kbd> 切换视角</span><span><kbd>ESC</kbd> 暂停</span></div>
     </main>
