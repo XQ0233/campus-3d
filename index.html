@@ -6,10 +6,10 @@
     <meta name="theme-color" content="#202d28" />
     <meta name="description" content="校园 3D 漫游，支持第一人称探索与全校鸟瞰。" />
     <link rel="icon" href="data:," />
-    <title>校园 3D 漫游</title>
+    <title>校园 3D 漫游 · 不断完善中</title>
     <!-- The first paint must work before the application bundle arrives. -->
     <style>body{background:#202d28;margin:0}#loading~:not(script){visibility:hidden}#loading{z-index:20;color:#fff3dc;text-align:center;background:radial-gradient(at 50% 40%,#324b3f,#1a2a25 75%);place-items:center;font:14px Microsoft YaHei,PingFang SC,sans-serif;display:grid;position:fixed;inset:0;overflow:auto}#loading .splash{width:min(360px,82vw);padding:22px 0}#loading svg{color:#e7c68f;width:82%;margin:0 auto 18px;display:block}#loading strong{letter-spacing:.12em;margin-bottom:36px;font:400 clamp(26px,7vw,36px) SimSun,serif;display:block}#load-track{background:#fff2d526;border-radius:4px;height:4px;overflow:hidden}#load-track i{border-radius:inherit;transform-origin:0;background:#efc580;height:100%;transition:transform .15s ease-out;display:block}#load-track:not([aria-valuenow]) i{width:36%;animation:1.4s ease-in-out infinite stream}@keyframes stream{0%{transform:translate(-105%)}to{transform:translate(280%)}}#load-status{color:#eee7d9;justify-content:space-between;gap:8px;margin:14px 0 0;font-size:13px;display:flex}#load-step{color:#efce9c;font-variant-numeric:tabular-nums}#loading a{color:#efce9c;line-height:3}@media (prefers-reduced-motion:reduce){#load-track:not([aria-valuenow]) i{opacity:.4;width:100%;animation:none}#load-track i{transition:none}}</style>
-    <script type="module" crossorigin src="./assets/index-C9NvSEG6.js"></script>
+    <script type="module" crossorigin src="./assets/index-B5MqejDn.js"></script>
   </head>
   <body>
     <section id="loading" aria-label="正在加载三维校园">
@@ -29,7 +29,7 @@
           <path d="M3 85h294M123 85V29h54v56M119 29v-4l31-15 31 15v4zM123 54h54M134 54v31m32 0V54m-23 31V67a7 7 0 0 1 14 0v18M150 36v6l4 2"/>
           <circle cx="150" cy="42" r="9"/><path d="M112 89h76"/>
         </svg>
-        <strong>校园 3D 漫游</strong>
+        <strong>校园 3D 漫游 · 不断完善中</strong>
         <div id="load-track" role="progressbar" aria-label="校园加载进度"><i></i></div>
         <p id="load-status" role="status"><span>正在下载校园资源…</span><span id="load-step"></span></p>
         <a id="load-retry" href="" hidden>重新加载</a>
@@ -59,7 +59,7 @@
     <div id="viewport" aria-label="三维校园场景"></div>
     <header class="topbar"><a class="brand" href="./"><span class="brand-mark">C3D</span>Campus 3D Explorer</a></header>
     <main id="menu" class="menu">
-      <h1>校园 3D 漫游</h1>
+      <h1>校园 3D 漫游<small>不断完善中</small></h1>
       <button id="start" type="button">开始漫游 <span>↗</span></button>
       <p id="status" role="status"></p>
       <div class="settings">
@@ -69,10 +69,10 @@
       <nav class="viewpoints" aria-label="前往观景点">
         <button type="button" data-viewpoint="square">时代广场</button>
         <button type="button" data-viewpoint="clock">世纪钟</button>
-        <button type="button" data-viewpoint="teaching">一楼教室</button>
+        <button type="button" data-viewpoint="hospital">校医院</button>
         <button type="button" id="aerial">上帝视角</button>
-        <select id="entrance-view" aria-label="前往一楼大厅或楼外入口">
-          <option value="">前往一楼大厅或楼外入口</option>
+        <select id="entrance-view" aria-label="前往一楼大厅、楼外入口或桥梁">
+          <option value="">前往一楼大厅、楼外入口或桥梁</option>
         </select>
       </nav>
       <div class="instructions"><span><kbd>WASD</kbd> 移动</span><span><kbd>空格</kbd> 跳跃</span><span><kbd>G</kbd> 切换视角</span><span><kbd>ESC</kbd> 暂停</span></div>
